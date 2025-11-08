@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web App Interface with Header & Sidebar</title>
+
+    <!-- Google Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <img src="logo copy.png" alt="logo for website">
+        <h2>Online Learning </h2>
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>About Us</li>
+                <li>Blog</li>
+                <li>Contact Us</li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar" id="sidebar">
+        <ul>
+            <li><span class="material-symbols-outlined">home</span><p> <a href=" " target="_blank"> Dashboard </a></p></li>
+            <li><span class="material-symbols-outlined">school</span><p><a href="http://127.0.0.1:5500/index.html" target="_blank">Courses</a></p></li>
+            <li><span class="material-symbols-outlined">analytics</span><p> <a href=" " target="blank">Analytics</a></p></li>
+            <li><span class="material-symbols-outlined">settings</span><p> <a href=" " target="_blank"> Settings </a></p></li>
+            <li><span class="material-symbols-outlined">logout</span><p> <a href=" " target="_blank"> Logout</a></p></li>
+        </ul>
+        <button class="toggle-btn" onclick="toggleSidebar()">☰</button>
+    </div> 
+    
+
+
+    <!-- MAIN CONTENT -->
+    <div class="main-container" id="main">
+        <!-- <h1>Welcome to Admin Dashboard</h1> -->
+        
+    </di/v>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        function toggleSidebar() {
+            document.getElementById("sidebar").classList.toggle("closed");
+            document.getElementById("main").classList.toggle("closed");
+        }
+    </script>
+
+</body>
+</html>
